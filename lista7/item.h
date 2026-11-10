@@ -1,7 +1,7 @@
 #ifndef ITEM_H
 #define ITEM_H
 
-#define MAX_SIZE 5
+#define MAX_SIZE 30
 
 typedef int Item;
 #define key(A) (A)
