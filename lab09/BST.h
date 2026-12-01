@@ -4,9 +4,15 @@
 typedef struct Node Node;
 
 typedef int Key;
-typedef int Value;
 
-#define NULL_VALUE -1
-#define NULL_KEY '-'
+void BST_create();
+
+void BST_destroy();
+
+void BST_insert(Key k);
+
+int height();
+
+void traverse();
 
 #endif
